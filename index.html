@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Empowering 21st Century Educators</title>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="assets/mr30-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Selection screen -->
+  <main id="select" class="select">
+    <img class="logo" src="assets/mr30-logo.png" alt="Manav Rachna, 30 years, creating better humans since 1997">
+
+    <h1>Empowering 21st Century Educators</h1>
+    <h2>Which one will you grow this year?</h2>
+    <p class="hint">Tap your domain, then turn your brightness all the way up</p>
+
+    <ul id="domains" class="domains"></ul>
+  </main>
+
+  <!-- Lit screen -->
+  <section id="lit" class="lit" aria-live="polite" hidden>
+    <div id="litLabel" class="lit-label">
+      <span id="litIcon" class="lit-icon"></span>
+      <span id="litNum" class="lit-num"></span>
+      <span id="litName" class="lit-name"></span>
+    </div>
+    <button id="back" class="back" type="button">Change domain</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
